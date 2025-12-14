@@ -1,0 +1,3 @@
+pydub>=0.25.1
+click>=8.0.0
+audioop-lts  # Replacement for standard library audioop in Python 3.13+
